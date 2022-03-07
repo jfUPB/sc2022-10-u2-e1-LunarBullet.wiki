@@ -17,7 +17,16 @@ Esta parte es bien peculiar y genial, aunque me costo mucho.
 El objetivo consiste en encontrar los valores en comun de dos arrays, almacenarlos en un tercer array PERO no repetirlos.
 Como base cree 3 contadores extra y 2 variables, arraySize que guarda el tamano del array final no.3 y arrayElements que guarda los elementos en comun entre los dos arrays. Los contadores son ints a, b, c necesarios para que mi codigo que elimina objetos repetidos funcione.
 
-entonces, primero empezamos con un nested loop (for adentro de un for) de dos loops for que va de 0 hasta 
+Entonces, primero empezamos con un nested loop (for adentro de un for) de dos loops for que va de 0 hasta el tamano de los arrays 1 y 2.
+Despues en un if comparo si la posicion i del primer array contiene algun valor en el array2, de cumplirse, significa que tienen un elemento en comun, por consecuencia se suma al arraySize un +1 y dicho valor se agrega en arrayElements
+
+Una vez este proceso pasa por todos los valores, al final tendre arrayElements con todos los valores en comun, pero repetidos, y el arraySize con el tamano de dicho arrayElements. ESTO ES UN PROBLEMA! Por consecuencia debo eliminar todos los valores repetidos, aca va la utilidad de mis 3 contadores a b c.
+
+en otro nested for loop de dos for loops recorro y verifico mediante un if si hay algun elemento duplicado, de ser asi, elimino la posicion del elemento repetido y reduzco por consecuencia el arraySize--
+
+Una vez estos for loops terminan, tendre mi arrayElements sin valores repetidos y arraySize con el valor del tamano justo y real.
+
+por ultimo ultimo
 
 
 
