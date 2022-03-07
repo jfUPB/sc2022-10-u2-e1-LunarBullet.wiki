@@ -15,7 +15,9 @@ Ahora avanzando en un for loop voy asignandole los respectivos valores a parr.pd
 ## PARTE ArrayCommon
 Esta parte es bien peculiar y genial, aunque me costo mucho.
 El objetivo consiste en encontrar los valores en comun de dos arrays, almacenarlos en un tercer array PERO no repetirlos.
-Como base cree 3 variables, arraySize que guarda el tamano del array final 3, arrayElements que guarda los elementos en comun entre los dos arrays, y repeatedChecker, una variable que cambia en tiempo real para comparar, pero al final no termine usandola.
+Como base cree 3 contadores extra y 2 variables, arraySize que guarda el tamano del array final no.3 y arrayElements que guarda los elementos en comun entre los dos arrays. Los contadores son ints a, b, c necesarios para que mi codigo que elimina objetos repetidos funcione.
+
+entonces, primero empezamos con un nested loop (for adentro de un for) de dos loops for que va de 0 hasta 
 
 
 
