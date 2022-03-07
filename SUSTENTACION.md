@@ -26,7 +26,9 @@ en otro nested for loop de dos for loops recorro y verifico mediante un if si ha
 
 Una vez estos for loops terminan, tendre mi arrayElements sin valores repetidos y arraySize con el valor del tamano justo y real.
 
-por ultimo ultimo
+por ultimo asigno a arrayOut.size el valor de arraySize
+despues en arrayOut.pdata le asigno un valor en memoria de sizeof arraySize
+Y FINALIZANDO! recorro en un for (que va de 0 hasta arraySize) a arrayElements y respectivamente le voy asignando cada valor a arrayOut.pdata[i] sus valores no repetidos en comun de arr1 y arr2 que estan en arrayElements[i].
 
 
 
